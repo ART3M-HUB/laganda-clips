@@ -10,6 +10,7 @@ processed.txt (ett filnamn per rad) och committas i repot.
 
 import json
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -21,21 +22,26 @@ PROCESSED = ROOT / "processed.txt"
 AUDIO_EXT = (".wav", ".mp3", ".m4a", ".aac", ".flac", ".mp4", ".mov", ".webm")
 
 
+def norm(name: str) -> str:
+    # Drive skriver t.ex. "ö" som o + kombinerande tecken (NFD); jämför i NFC
+    return unicodedata.normalize("NFC", name.strip())
+
+
 def done() -> set:
     if not PROCESSED.exists():
         return set()
-    return {line.strip() for line in PROCESSED.read_text().splitlines() if line.strip()}
+    return {norm(line) for line in PROCESSED.read_text().splitlines() if line.strip()}
 
 
 def main():
     if len(sys.argv) == 3 and sys.argv[1] == "--done":
-        names = done() | {sys.argv[2].strip()}
+        names = done() | {norm(sys.argv[2])}
         PROCESSED.write_text("\n".join(sorted(names)) + "\n")
         print(f"Markerat som klart: {sys.argv[2]}")
         return
     seen = done()
     for fid, name in list_folder(BRAND["drive"]["incoming"]):
-        if name.strip() in seen or not name.lower().endswith(AUDIO_EXT):
+        if norm(name) in seen or not name.lower().endswith(AUDIO_EXT):
             continue
         if name.lower().startswith("copy of "):
             continue
