@@ -1,0 +1,79 @@
+{
+ "episode": "avsnitt-henrik",
+ "audio": "work/henrik/henrik.wav",
+ "words": "work/henrik/words_final.json",
+ "clips": [
+  {"id": "henrik01", "start": 1377.2, "end": 1408.67,
+   "title": "Make sprint training a game",
+   "broll": [37, 38, 69, 70, 90, 91, 92, 130, 131, 135, 156, 161, 26, 27],
+   "posts": {
+    "instagram": "75 %, 80 %, 85 %… spelarna är inte så finjusterade 🏃‍♂️💨 Henrik Karlström gör hellre sprintträningen till en lek: få försprång – och blir du ikappsprungen blir det 10 burpees. Tävling = full fart!\n\n#sprintträning #snabbhet #fysträning #fotboll #tränare #laganda",
+    "facebook": "Att be spelarna springa på 75, 80 och 85 procent fungerar sällan – de är inte så finjusterade. I senaste poddavsnittet berättar fystränaren Henrik Karlström hur Henrik i stället gör sprinten till en tävling: få en meters försprång och om tränaren tar dig blir det tio burpees. Hur får ni in tävling i snabbhetsträningen?",
+    "linkedin": "Gör snabbhetsträningen till en tävling.\n\nFystränaren Henrik Karlström beskriver ett vanligt upplägg: spelarna springer på 75, 80, 85 och 95 procent av maxfart. Problemet är att spelarna inte är så finjusterade. Henriks alternativ är en jaktlek med försprång och en liten konsekvens – och resultatet blir både roligare och mer på riktigt.\n\n#fysträning #tränare #fotboll",
+    "x": "Sprint på 75, 80, 85 %? Spelarna är inte så finjusterade. Gör det till en tävling i stället – blir du ikappsprungen blir det 10 burpees. Henrik Karlström i senaste avsnittet. #fysträning"
+   }},
+  {"id": "henrik02", "start": 1473.0, "end": 1529.83,
+   "title": "The more athletic player always wins",
+   "broll": [14, 23, 24, 25, 36, 72, 73, 74, 75, 76, 124, 151, 50, 51],
+   "posts": {
+    "instagram": "Från 35 till 37 cm i vertikalhopp – på högsta nivå kan det vara skillnaden 📈 Henrik Karlström: med samma skicklighet vinner den mer atletiska spelaren. Varje gång.\n\n#fysträning #styrketräning #hopp #fotboll #tränare #laganda",
+    "facebook": "\"En mer atletisk spelare med samma skicklighet kommer alltid att slå den som är mindre atletisk.\" Fystränaren Henrik Karlström tycker att fotbollen är lite rädd för belastning – spelarna har säsong nästan hela året, så när ska man pusha dem? Håller ni med?",
+    "linkedin": "Vågar vi belasta tillräckligt?\n\nFystränaren Henrik Karlström menar att två centimeter mer i vertikalhopp kan vara avgörande på högsta nivå, och att fotbollen ofta är för rädd för belastning. När spelarna har säsong nästan året runt måste vi hitta fönstren där kroppen får pushas. Henriks enkla kalkyl: samma skicklighet + mer atletisk = vinner.\n\n#fysträning #tränare #fotboll",
+    "x": "Två cm mer i vertikalhopp kan vara avgörande på högsta nivå. Med samma skicklighet slår den mer atletiska spelaren alltid den andra, säger Henrik Karlström. #fysträning"
+   }},
+  {"id": "henrik03", "start": 1712.4, "end": 1771.07,
+   "title": "The golden window most footballers miss",
+   "broll": [1, 3, 9, 12, 34, 49, 54, 55, 0, 17, 58, 62, 156, 161],
+   "posts": {
+    "instagram": "15 år, talang, spelar upp ett åldersled – och får två matcher i veckan ⚽️ Men ingen styrketräning. Henrik Karlström: då missar man ett gyllene fönster på fyra–fem år för atletisk utveckling ⏳\n\n#ungdomsfotboll #fysträning #styrketräning #fotboll #tränare #laganda",
+    "facebook": "En talangfull 15-åring spelar ofta två matcher i veckan – och därför belastas hen inte med styrketräning. Fystränaren Henrik Karlström menar att man då missar ett gyllene fönster på fyra–fem år, och att alla under 25 har mycket att vinna på att pushas lite mer. Hur ser det ut i er klubb?",
+    "linkedin": "Det gyllene fönstret för atletisk utveckling.\n\nFystränaren Henrik Karlström pekar på ett mönster: talangfulla 15-åringar spelar matcher i två åldersgrupper och får därför ingen styrketräning. Att spela mycket gör dem till bättre fotbollsspelare – men man missar fyra–fem år med stor potential för atletisk utveckling. Enligt Henrik gäller det i viss mån upp till 25 års ålder.\n\n#ungdomsfotboll #fysträning #tränare",
+    "x": "Talangfull 15-åring, två matcher i veckan – och ingen styrketräning. Då missar man ett gyllene fönster på 4–5 år, säger Henrik Karlström. #ungdomsfotboll #fysträning"
+   }},
+  {"id": "henrik04", "start": 1875.64, "end": 1928.49,
+   "title": "Stop hunting for the next Iniesta",
+   "broll": [56, 57, 59, 60, 61, 126, 127, 156, 161, 152, 153, 130],
+   "posts": {
+    "instagram": "Alla tränare vill få fram nästa Iniesta. Chansen? Nästan noll 🎯 Henrik Karlström: ge 100 spelare atletisk träning så når 80–90 av dem mycket längre 💪\n\n#fotboll #fysträning #spelarutveckling #ungdomsfotboll #tränare #laganda",
+    "facebook": "Att ta fram nästa Iniesta eller Pirlo kanske kräver tiotusentals spelare. Men om man låter 100 spelare träna sin atletiska sida är fystränaren Henrik Karlström övertygad om att 80–90 av dem når mycket längre – utan att det tekniska och taktiska behöver lida. Vad tror ni?",
+    "linkedin": "Utveckla de många, inte bara jaga undantaget.\n\nFystränaren Henrik Karlström menar att chansen att få fram nästa Iniesta är minimal. Satsar man i stället på atletisk utveckling för 100 spelare får man enligt Henrik 80–90 spelare som presterar mycket bättre, mer motståndskraftiga och mer atletiska – utan stora avkall på teknik och taktik.\n\n#spelarutveckling #fysträning #fotboll",
+    "x": "Chansen att få fram nästa Iniesta är nästan noll. Ge 100 spelare atletisk träning så når 80–90 av dem mycket längre, säger Henrik Karlström. #fotboll #fysträning"
+   }},
+  {"id": "henrik05", "start": 2845.4, "end": 2883.73,
+   "title": "Is every sprinter wrong and football right?",
+   "broll": [184, 185, 188, 189, 190, 204, 205, 119, 121, 37, 38, 179],
+   "posts": {
+    "instagram": "Världens snabbaste idrottare tränar med tunga vikter 🏋️ Så antingen har alla de fel och fotbollen rätt – eller tvärtom 🤔 Henrik Karlström om varför allt inte kan göras på planen.\n\n#styrketräning #snabbhet #fysträning #fotboll #tränare #laganda",
+    "facebook": "\"Kan vi inte göra allt på planen?\" Fystränaren Henrik Karlström svarar med en fråga: världens snabbaste och mest vältränade idrottare tränar med tunga vikter och gör saker som inte är idrottsspecifika. Har alla de fel och fotbollen rätt? Vad tycker ni?",
+    "linkedin": "Idrottsspecifikt är inte allt.\n\nNär tränare frågar om all fysträning kan göras på planen pekar fystränaren Henrik Karlström på att världens snabbaste idrottare tränar tungt och gör hastighetsspecifika saker utanför sin idrott. Henrik väljer hellre det som är beprövat än att leta efter en enhörning.\n\n#fysträning #styrketräning #fotboll",
+    "x": "De snabbaste idrottarna i världen tränar med tunga vikter. Antingen har alla de fel och fotbollen rätt – eller tvärtom. Henrik Karlström i senaste avsnittet. #styrketräning"
+   }},
+  {"id": "henrik06", "start": 3046.74, "end": 3105.97,
+   "title": "Why player availability wins trophies",
+   "broll": [39, 40, 1, 3, 9, 12, 4, 20, 21, 41, 42, 54, 55],
+   "posts": {
+    "instagram": "80 % tillgängliga spelare: topp två i ligan. 87 %: final i Champions League 🏆 Henrik Karlström om tillgänglighet i Real Madrid – och varför fysisk kapacitet hjälper 💪\n\n#fysträning #skadeförebyggande #fotboll #tränare #championsleague #laganda",
+    "facebook": "Henrik Karlström berättar om Real Madrid: med 80 procent tillgängliga spelare blev de etta eller tvåa i ligan men tog sig inte förbi kvartsfinal i Champions League. Med 87 procent var de plötsligt i final. Henriks slutsats: kan du göra spelarna mer tillgängliga får du bättre resultat. Hur jobbar ni med det?",
+    "linkedin": "Tillgänglighet är den enklaste säljpunkten för fysträning.\n\nFystränaren Henrik Karlström återberättar hur skillnaden mellan 80 och 87 procent spelartillgänglighet i Real Madrid motsvarade skillnaden mellan kvartsfinal och final i Champions League. Kan du hålla fler spelare tillgängliga för match blir resultaten bättre – och att bygga fysisk kapacitet hjälper till med det.\n\n#fysträning #skadeförebyggande #fotboll",
+    "x": "Real Madrid med 80 % tillgängliga spelare: ut i kvartsfinal. Med 87 %: final. Bygg fysisk kapacitet så blir fler spelare tillgängliga, säger Henrik Karlström. #fysträning"
+   }},
+  {"id": "henrik07", "start": 3283.22, "end": 3334.81,
+   "title": "How to win over your head coach",
+   "broll": [34, 49, 54, 55, 126, 2, 16, 43, 44, 145, 146, 57],
+   "posts": {
+    "instagram": "Fystränare: börja inte med \"jag vet allt, gör så här\" 🙅 Fråga huvudtränaren vad hen vill se på planen – och hjälp hen att nå dit 🤝 Tips från Henrik Karlström.\n\n#fysträning #tränare #ledarskap #fotboll #coaching #laganda",
+    "facebook": "Hur får man huvudtränaren med sig som fystränare? Henrik Karlström tipsar: fråga vad tränaren vill uppnå på planen och visa att du kan hjälpa till med det. \"Lägg dina timmar på det du är bäst på, så hjälper jag dig.\" Hur samarbetar ni i er stab?",
+    "linkedin": "Ett råd till fystränare som kommer in i ett nytt lag.\n\nHenrik Karlström menar att man inte ska gå in och säga att man vet allt. Fråga i stället huvudtränaren vad hen vill se på planen och visa hur din expertis kan hjälpa till att nå dit. Det är tränaren som får ta smällen om resultaten uteblir – så hjälp tränaren att lyckas.\n\n#fysträning #ledarskap #tränare",
+    "x": "Fystränare: fråga huvudtränaren vad hen vill se på planen och hjälp hen att nå dit – i stället för att säga att du vet allt. Henrik Karlström i senaste avsnittet. #tränare"
+   }},
+  {"id": "henrik08", "start": 3364.43, "end": 3392.82,
+   "title": "Sweden's most athletic athletes? Handball players",
+   "broll": [163, 171, 177, 187, 191, 122, 123, 134, 138, 168, 7, 19],
+   "posts": {
+    "instagram": "Vilka är Sveriges mest atletiska idrottare? Enligt Henrik Karlström: handbollsspelare 🤾 15–20 kg tyngre men lika snabba, hoppar högre och har en otrolig rotation 💥\n\n#handboll #fysträning #idrott #styrketräning #tränare #laganda",
+    "facebook": "Vilka idrottare är mest atletiska i Sverige? Fystränaren Henrik Karlström tvekar inte: handbollsspelare. Enligt Henrik väger de kanske 15–20 kilo mer per position, men är lika snabba, hoppar högre och kan rotera och kasta. Fotbollsspelare hamnar inte topp tre. Håller ni med?",
+    "linkedin": "Vad kan fotbollen lära av handbollen?\n\nFystränaren Henrik Karlström, som jobbat med flera idrotter, rankar handbollsspelare som Sveriges mest atletiska: tyngre men lika snabba, med högre hopp och stark rotation. Fotbollsspelare hamnar enligt Henrik inte topp tre.\n\n#fysträning #handboll #idrott",
+    "x": "Sveriges mest atletiska idrottare? Handbollsspelare, enligt Henrik Karlström: 15–20 kg tyngre men lika snabba och hoppar högre. Fotboll? Inte topp tre. #handboll #fysträning"
+   }}
+ ]
+}
