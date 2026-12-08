@@ -43,6 +43,7 @@ from PIL import ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import broll as brollmod  # noqa: E402
+import broll_pick  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BRAND = json.loads((ROOT / "config" / "brand.json").read_text())
@@ -228,10 +229,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return head + "\n".join(ev) + "\n"
 
 
-def render_one(audio, words, clip, fmt, broll, outfile, workdir):
-    w, h = BRAND["formats"][fmt]
+def clip_words(words, clip):
+    """Klippets ord med tider relativt klippets start, sammanslagna och rättade."""
     start, end = float(clip["start"]), float(clip["end"])
-    dur = end - start
     fixes = clip.get("fix", {})
     rel = []
     for x in words:
@@ -247,26 +247,33 @@ def render_one(audio, words, clip, fmt, broll, outfile, workdir):
         for a, b in fixes.items():
             r["w"] = re.sub(rf"(?<![\w-]){re.escape(a)}(?![\w-])", b, r["w"])
     rel = [r for r in rel if r["w"].strip()]
+    return rel
+
+
+def render_one(audio, words, clip, fmt, pieces, outfile, workdir):
+    w, h = BRAND["formats"][fmt]
+    start, end = float(clip["start"]), float(clip["end"])
+    dur = end - start
+    rel = clip_words(words, clip)
     ass = workdir / f"{clip['id']}_{fmt}.ass"
     ass.write_text(build_ass(rel, clip["title"], dur, w, h))
 
-    seg = float(STYLE.get("broll_seconds", 4.0))
-    inputs, fparts = [], []
-    n = max(1, math.ceil(dur / seg))
-    labels = []
-    for i in range(n):
-        src = broll[i % len(broll)]
-        # varje klipp används från början; återkommer det, ta en senare bit
-        off = (i // len(broll)) * seg
-        inputs += ["-stream_loop", "-1", "-ss", f"{off:.2f}", "-t", f"{seg:.2f}", "-i", str(src)]
+    inputs, fparts, labels = [], [], []
+    for i, (a, b, sc, _) in enumerate(pieces):
+        need = b - a
+        # scenen är ett avsnitt där något händer; ta biten mitt i den
+        off = sc["s"] + max(0.0, (sc["e"] - sc["s"] - need) * 0.4)
+        inputs += ["-ss", f"{off:.2f}", "-t", f"{need + 0.1:.2f}", "-i", str(brollmod.path_for(sc["k"]))]
         fparts.append(
             f"[{i}:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
-            f"fps={FPS},setsar=1,format=yuv420p,trim=duration={seg:.2f},setpts=PTS-STARTPTS[b{i}]"
+            f"fps={FPS},setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration=1,"
+            f"trim=duration={need:.3f},setpts=PTS-STARTPTS[b{i}]"
         )
         labels.append(f"[b{i}]")
+    n = len(pieces)
     dim = STYLE.get("broll_dim", 0.0)
     post = f",eq=brightness={-dim:.2f}" if dim else ""
-    fparts.append(f"{''.join(labels)}concat=n={n}:v=1:a=0,trim=duration={dur:.2f}{post}[bg]")
+    fparts.append(f"{''.join(labels)}concat=n={n}:v=1:a=0,tpad=stop_mode=clone:stop_duration=1,trim=duration={dur:.2f}{post}[bg]")
     inputs += ["-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(audio)]
     ass_arg = str(ass).replace(":", "\\:")
     fparts.append(f"[bg]subtitles={ass_arg}:fontsdir={FONTS}[v]")
@@ -310,22 +317,31 @@ def main():
     workdir = ROOT / "work" / "ass"
     workdir.mkdir(parents=True, exist_ok=True)
 
+    # B-roll väljs för alla klipp i avsnittet i tur och ordning, så att samma
+    # scen inte återkommer; valet sparas bredvid planen
+    used, choice = set(), {}
+    for clip in plan["clips"]:
+        rel = clip_words(words, clip)
+        dur = float(clip["end"]) - float(clip["start"])
+        choice[clip["id"]] = broll_pick.choose(rel, dur, clip.get("topics", []), used)
+    log = Path(args.plan).with_name("broll_choice.json")
+    log.write_text(json.dumps({cid: [{"from": round(a, 2), "to": round(b, 2), "scene": sc["id"],
+                                      "desc": sc.get("desc", ""), "matched": m} for a, b, sc, m in v]
+                               for cid, v in choice.items()}, ensure_ascii=False, indent=1))
+
     clips = [c for c in plan["clips"] if not args.clip or c["id"] == args.clip]
-    needed = sorted({k for c in clips for k in c.get("broll", [])})
-    if needed:
-        print(f"Hämtar {len(needed)} B-roll-klipp ...", flush=True)
-        brollmod.fetch_many(needed)
+    needed = sorted({sc["k"] for c in clips for _, _, sc, _ in choice[c["id"]]})
+    print(f"Hämtar {len(needed)} B-roll-filmer ...", flush=True)
+    brollmod.fetch_many(needed)
 
     for clip in clips:
-        broll = [brollmod.path_for(k) for k in clip.get("broll", [])]
-        if not broll:
-            sys.exit(f"Klipp {clip['id']} saknar 'broll' i planen")
+        pieces = choice[clip["id"]]
         outdir = ROOT / "out" / plan["episode"] / f"{clip['id']}-{slug(clip['title'])}"
         outdir.mkdir(parents=True, exist_ok=True)
         for fmt in formats:
             target = outdir / f"{fmt}.mp4"
             print(f"  {clip['id']} {fmt} -> {target.relative_to(ROOT)}", flush=True)
-            render_one(plan["audio"], words, clip, fmt, broll, target, workdir)
+            render_one(plan["audio"], words, clip, fmt, pieces, target, workdir)
         write_posts(clip, outdir, formats)
     print("Klart.")
 
