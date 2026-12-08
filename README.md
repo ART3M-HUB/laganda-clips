@@ -51,11 +51,13 @@ pip install -r requirements.txt     # kräver även ffmpeg
 python clips/fetch_drive.py <länk till mapp 1> work/avsnitt
 python clips/transcribe.py work/avsnitt/<fil> work/avsnitt
 # skriv work/avsnitt/plan.json (se render.py för format)
-python clips/render.py work/avsnitt/plan.json --broll work/broll
+python clips/render.py work/avsnitt/plan.json
 ```
 
-Utseendet (färger, typsnitt, antal ord per undertextrad, hur länge varje
-B-roll visas) ställs in i `config/brand.json`. Typsnitten i `fonts/` är
+Utseendet (färger, typsnitt, antal ord per undertextrad) ställs in i
+`config/brand.json`. B-roll väljs per mening ur `config/broll_scenes.json`
+(vad som händer i varje film, sekund för sekund) så att bilden passar det som
+sägs – se `clips/broll_pick.py`. Typsnitten i `fonts/` är
 Google Fonts-ersättare för profilens typsnitt (OFL-licens).
 
 Taligenkänning: KBLab:s svenska Whisper-modell (`KBLab/kb-whisper-small`),

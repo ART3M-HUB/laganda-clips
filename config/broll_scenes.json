@@ -1,0 +1,2079 @@
+{
+ "_info": "Scener i B-roll-filmerna (Drive-mapp 3), genomgångna bildruta för bildruta. k = filmens löpnummer i broll_tags.json, s–e = sekunder där något händer. Utelämnade: filmer med TikTok-/PRISM-logga eller skärminspelning, dubbletter (21,22,24,25,27,28,30,31), filmer kortare än 2 s och filmer där inget händer. keywords: ord i talet (regex) som ger taggen.",
+ "keywords": {
+  "sprint": [
+   "sprints?",
+   "sprinting",
+   "sprinters?",
+   "speed",
+   "fast",
+   "faster",
+   "fastest",
+   "runs?",
+   "running",
+   "runners?",
+   "ran",
+   "accelerat\\w*",
+   "acceleration",
+   "snabb\\w*",
+   "spring\\w*",
+   "sprinta\\w*",
+   "löp\\w*",
+   "fart\\w*",
+   "accelera\\w*",
+   "wingers?",
+   "counter",
+   "chase",
+   "catch"
+  ],
+  "hopp": [
+   "jumps?",
+   "jumping",
+   "jumped",
+   "vertical",
+   "plyo\\w*",
+   "hops?",
+   "bounc\\w*",
+   "hopp\\w*",
+   "spänst\\w*",
+   "explosiv\\w*",
+   "explosive",
+   "power\\w*",
+   "header",
+   "elastic\\w*"
+  ],
+  "styrka": [
+   "strength",
+   "strong",
+   "stronger",
+   "squats?",
+   "squatting",
+   "deadlifts?",
+   "lift\\w*",
+   "heavy",
+   "loads?",
+   "loading",
+   "loaded",
+   "weights?",
+   "gym",
+   "muscle\\w*",
+   "intensity",
+   "styrk\\w*",
+   "stark\\w*",
+   "knäböj\\w*",
+   "marklyft\\w*",
+   "vikt\\w*",
+   "tung\\w*",
+   "belastning\\w*",
+   "skivstång\\w*",
+   "trap",
+   "clean",
+   "split",
+   "lunges?",
+   "rdls?",
+   "nordics?",
+   "hamstrings?",
+   "bench"
+  ],
+  "overkropp": [
+   "pull-?ups?",
+   "chin-?ups?",
+   "press\\w*",
+   "push-?ups?",
+   "arms?",
+   "shoulders?",
+   "överkropp\\w*",
+   "armar",
+   "axlar",
+   "hang\\w*",
+   "throw\\w*",
+   "kast\\w*"
+  ],
+  "rorlighet": [
+   "mobility",
+   "balance",
+   "stability",
+   "core",
+   "warm-?ups?",
+   "warming",
+   "activation",
+   "activate",
+   "prevent\\w*",
+   "injur\\w*",
+   "resilien\\w*",
+   "recover\\w*",
+   "rörlighet\\w*",
+   "balans\\w*",
+   "bål\\w*",
+   "uppvärmning\\w*",
+   "föraktiv\\w*",
+   "skad\\w*",
+   "stretch\\w*",
+   "control"
+  ],
+  "fotarbete": [
+   "footwork",
+   "agility",
+   "quick",
+   "feet",
+   "turns?",
+   "turning",
+   "change",
+   "direction",
+   "rotate",
+   "rotation",
+   "ladder",
+   "coordination",
+   "fotarbete\\w*",
+   "vänd\\w*",
+   "koordination\\w*",
+   "riktningsförändring\\w*",
+   "smidig\\w*"
+  ],
+  "slade": [
+   "sleds?",
+   "släd\\w*"
+  ],
+  "match": [
+   "match\\w*",
+   "games?",
+   "league",
+   "champions",
+   "season\\w*",
+   "finals?",
+   "quarter-?finals?",
+   "goals?",
+   "opponents?",
+   "win",
+   "wins",
+   "won",
+   "trophies",
+   "trophy",
+   "cup",
+   "pitch",
+   "field",
+   "on-?field",
+   "europa",
+   "premier",
+   "matcher",
+   "liga\\w*",
+   "säsong\\w*",
+   "mål",
+   "vinn\\w*",
+   "plan",
+   "planen",
+   "football",
+   "soccer",
+   "fotboll\\w*",
+   "messi",
+   "iniesta",
+   "pirlo",
+   "real",
+   "madrid",
+   "starting"
+  ],
+  "lag": [
+   "teams?",
+   "squad\\w*",
+   "players?",
+   "club\\w*",
+   "academy",
+   "youth",
+   "kids",
+   "children",
+   "age",
+   "u-?\\d+s?",
+   "coach\\w*",
+   "manager\\w*",
+   "staff",
+   "together",
+   "group",
+   "lag\\w*",
+   "spelare\\w*",
+   "klubb\\w*",
+   "tränar\\w*",
+   "ungdom\\w*",
+   "barn\\w*",
+   "grupp\\w*",
+   "akademi\\w*",
+   "trust",
+   "talk\\w*",
+   "communicat\\w*",
+   "listen\\w*"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "1a",
+   "k": 1,
+   "s": 0.0,
+   "e": 9.0,
+   "tags": [
+    "match",
+    "lag"
+   ],
+   "desc": "Ungdomsmatch på konstgräs, vidvinkel",
+   "motion": 5.3
+  },
+  {
+   "id": "2a",
+   "k": 2,
+   "s": 3.6,
+   "e": 6.25,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprintstart i gymmet mot kameran",
+   "motion": 9.6
+  },
+  {
+   "id": "3a",
+   "k": 3,
+   "s": 0.0,
+   "e": 5.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Ungdomsmatch: närkamp och löpning med boll",
+   "motion": 10.2
+  },
+  {
+   "id": "3b",
+   "k": 3,
+   "s": 30.0,
+   "e": 35.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Ungdomsmatch: anfall mot mål",
+   "motion": 7.4
+  },
+  {
+   "id": "3c",
+   "k": 3,
+   "s": 44.0,
+   "e": 49.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Ungdomsmatch: spelare driver bollen",
+   "motion": 10.6
+  },
+  {
+   "id": "3d",
+   "k": 3,
+   "s": 60.0,
+   "e": 65.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Ungdomsmatch: närkamp och tackling",
+   "motion": 13.6
+  },
+  {
+   "id": "3e",
+   "k": 3,
+   "s": 66.0,
+   "e": 71.5,
+   "tags": [
+    "match",
+    "lag"
+   ],
+   "desc": "Ungdomsmatch: spelet flyttar sig över planen",
+   "motion": 8.6
+  },
+  {
+   "id": "3f",
+   "k": 3,
+   "s": 76.0,
+   "e": 81.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Ungdomsmatch: duell och dribbling",
+   "motion": 13.6
+  },
+  {
+   "id": "3g",
+   "k": 3,
+   "s": 86.0,
+   "e": 91.5,
+   "tags": [
+    "match",
+    "lag"
+   ],
+   "desc": "Ungdomsmatch: vidvinkel med många spelare",
+   "motion": 9.7
+  },
+  {
+   "id": "7a",
+   "k": 7,
+   "s": 0.0,
+   "e": 3.6,
+   "tags": [
+    "overkropp",
+    "styrka"
+   ],
+   "desc": "Pull-ups",
+   "motion": 8.6
+  },
+  {
+   "id": "7b",
+   "k": 7,
+   "s": 4.0,
+   "e": 8.0,
+   "tags": [
+    "overkropp"
+   ],
+   "desc": "Armhävningar",
+   "motion": 7.5
+  },
+  {
+   "id": "9a",
+   "k": 9,
+   "s": 1.0,
+   "e": 12.5,
+   "tags": [
+    "match",
+    "lag"
+   ],
+   "desc": "Kvällsmatch på belyst plan",
+   "motion": 3.9
+  },
+  {
+   "id": "12a",
+   "k": 12,
+   "s": 1.0,
+   "e": 13.0,
+   "tags": [
+    "lag",
+    "match"
+   ],
+   "desc": "Arena i kvällsljus, laget på planen",
+   "motion": 3.0
+  },
+  {
+   "id": "14a",
+   "k": 14,
+   "s": 0.5,
+   "e": 4.2,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp upp på hög låda",
+   "motion": 2.8
+  },
+  {
+   "id": "14b",
+   "k": 14,
+   "s": 14.5,
+   "e": 19.5,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp, hopp och landning",
+   "motion": 3.5
+  },
+  {
+   "id": "14c",
+   "k": 14,
+   "s": 28.0,
+   "e": 30.6,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp",
+   "motion": 3.3
+  },
+  {
+   "id": "16a",
+   "k": 16,
+   "s": 0.5,
+   "e": 5.75,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Sidohopp i gymmet",
+   "motion": 10.5
+  },
+  {
+   "id": "17a",
+   "k": 17,
+   "s": 0.0,
+   "e": 3.6,
+   "tags": [
+    "rorlighet",
+    "styrka"
+   ],
+   "desc": "Rotation med stång",
+   "motion": 5.9
+  },
+  {
+   "id": "17b",
+   "k": 17,
+   "s": 3.6,
+   "e": 6.2,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Bålrotation med pinne",
+   "motion": 12.1
+  },
+  {
+   "id": "17c",
+   "k": 17,
+   "s": 6.2,
+   "e": 10.0,
+   "tags": [
+    "styrka",
+    "rorlighet"
+   ],
+   "desc": "Rotationsövning med landmine",
+   "motion": 7.7
+  },
+  {
+   "id": "17d",
+   "k": 17,
+   "s": 10.0,
+   "e": 12.98,
+   "tags": [
+    "styrka",
+    "rorlighet"
+   ],
+   "desc": "Rotation i maskin",
+   "motion": 11.0
+  },
+  {
+   "id": "19a",
+   "k": 19,
+   "s": 0.0,
+   "e": 5.65,
+   "tags": [
+    "overkropp",
+    "rorlighet"
+   ],
+   "desc": "Hängande knälyft med boll",
+   "motion": 13.9
+  },
+  {
+   "id": "20a",
+   "k": 20,
+   "s": 0.0,
+   "e": 5.55,
+   "tags": [
+    "overkropp"
+   ],
+   "desc": "Handstående mot vägg",
+   "motion": 5.6
+  },
+  {
+   "id": "23a",
+   "k": 23,
+   "s": 0.0,
+   "e": 8.88,
+   "tags": [
+    "styrka",
+    "rorlighet"
+   ],
+   "desc": "Utfallssteg med medicinboll och rotation",
+   "motion": 5.9
+  },
+  {
+   "id": "26a",
+   "k": 26,
+   "s": 1.5,
+   "e": 7.08,
+   "tags": [
+    "rorlighet",
+    "styrka"
+   ],
+   "desc": "Enbent marklyft framåt, balans",
+   "motion": 8.6
+  },
+  {
+   "id": "29a",
+   "k": 29,
+   "s": 0.3,
+   "e": 4.65,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Sidohopp på ett ben",
+   "motion": 10.5
+  },
+  {
+   "id": "34a",
+   "k": 34,
+   "s": 0.0,
+   "e": 6.85,
+   "tags": [
+    "lag",
+    "rorlighet"
+   ],
+   "desc": "Uppvärmning i par på gräs",
+   "motion": 8.3
+  },
+  {
+   "id": "36a",
+   "k": 36,
+   "s": 0.0,
+   "e": 3.08,
+   "tags": [
+    "hopp",
+    "rorlighet"
+   ],
+   "desc": "Hopp och balans på bosuboll",
+   "motion": 11.1
+  },
+  {
+   "id": "37a",
+   "k": 37,
+   "s": 0.0,
+   "e": 8.5,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprintövning på konstgrässtråk",
+   "motion": 16.9
+  },
+  {
+   "id": "39a",
+   "k": 39,
+   "s": 0.0,
+   "e": 6.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Arena, publik och match",
+   "motion": 13.2
+  },
+  {
+   "id": "40a",
+   "k": 40,
+   "s": 0.0,
+   "e": 6.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Arenamatch uppifrån",
+   "motion": 8.0
+  },
+  {
+   "id": "40b",
+   "k": 40,
+   "s": 6.0,
+   "e": 11.0,
+   "tags": [
+    "match"
+   ],
+   "desc": "Arenamatch, anfall",
+   "motion": 12.1
+  },
+  {
+   "id": "41a",
+   "k": 41,
+   "s": 2.5,
+   "e": 5.0,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp från knästående",
+   "motion": 17.8
+  },
+  {
+   "id": "42a",
+   "k": 42,
+   "s": 2.0,
+   "e": 6.5,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp från knästående upp på fötter",
+   "motion": 7.9
+  },
+  {
+   "id": "43a",
+   "k": 43,
+   "s": 0.0,
+   "e": 5.2,
+   "tags": [
+    "sprint",
+    "fotarbete"
+   ],
+   "desc": "Löpning mellan koner",
+   "motion": 11.4
+  },
+  {
+   "id": "44a",
+   "k": 44,
+   "s": 0.0,
+   "e": 2.8,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint mellan koner",
+   "motion": 13.0
+  },
+  {
+   "id": "45a",
+   "k": 45,
+   "s": 0.0,
+   "e": 4.75,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Sidoförflyttning vid koner",
+   "motion": 6.8
+  },
+  {
+   "id": "46a",
+   "k": 46,
+   "s": 0.0,
+   "e": 6.2,
+   "tags": [
+    "fotarbete",
+    "hopp"
+   ],
+   "desc": "Sidohopp mellan viktskivor",
+   "motion": 9.7
+  },
+  {
+   "id": "47a",
+   "k": 47,
+   "s": 0.0,
+   "e": 9.4,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Skridskohopp mellan viktskivor",
+   "motion": 14.1
+  },
+  {
+   "id": "48a",
+   "k": 48,
+   "s": 0.0,
+   "e": 5.08,
+   "tags": [
+    "overkropp",
+    "rorlighet"
+   ],
+   "desc": "Ringar: hänga upp och ner",
+   "motion": 9.6
+  },
+  {
+   "id": "50a",
+   "k": 50,
+   "s": 0.0,
+   "e": 4.98,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Knäböj med skivstång",
+   "motion": 9.4
+  },
+  {
+   "id": "51a",
+   "k": 51,
+   "s": 0.0,
+   "e": 7.6,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Knäböj med skivstång, djupt",
+   "motion": 11.7
+  },
+  {
+   "id": "52a",
+   "k": 52,
+   "s": 0.0,
+   "e": 8.95,
+   "tags": [
+    "lag",
+    "styrka"
+   ],
+   "desc": "Laget tränar styrka i gymmet",
+   "motion": 17.5
+  },
+  {
+   "id": "53a",
+   "k": 53,
+   "s": 0.0,
+   "e": 9.4,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Marklyft med skivstång",
+   "motion": 8.9
+  },
+  {
+   "id": "54a",
+   "k": 54,
+   "s": 0.0,
+   "e": 9.2,
+   "tags": [
+    "lag",
+    "rorlighet"
+   ],
+   "desc": "Laget gör partnerövning på gräset",
+   "motion": 10.1
+  },
+  {
+   "id": "55a",
+   "k": 55,
+   "s": 0.0,
+   "e": 6.18,
+   "tags": [
+    "lag",
+    "rorlighet"
+   ],
+   "desc": "Bålövning i par, benkast",
+   "motion": 8.8
+  },
+  {
+   "id": "56a",
+   "k": 56,
+   "s": 0.0,
+   "e": 8.0,
+   "tags": [
+    "lag",
+    "rorlighet"
+   ],
+   "desc": "Laget värmer upp på gräset",
+   "motion": 11.3
+  },
+  {
+   "id": "57a",
+   "k": 57,
+   "s": 0.0,
+   "e": 5.08,
+   "tags": [
+    "lag",
+    "rorlighet"
+   ],
+   "desc": "Uppvärmning: krabbgång och utfall",
+   "motion": 8.1
+  },
+  {
+   "id": "58a",
+   "k": 58,
+   "s": 0.0,
+   "e": 6.05,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Frontböj med skivstång",
+   "motion": 11.0
+  },
+  {
+   "id": "60a",
+   "k": 60,
+   "s": 0.0,
+   "e": 3.15,
+   "tags": [
+    "lag",
+    "sprint"
+   ],
+   "desc": "Spelare löper på planen",
+   "motion": 5.1
+  },
+  {
+   "id": "61a",
+   "k": 61,
+   "s": 3.0,
+   "e": 6.9,
+   "tags": [
+    "sprint",
+    "lag"
+   ],
+   "desc": "Spelare sprintar mot kameran",
+   "motion": 13.8
+  },
+  {
+   "id": "62a",
+   "k": 62,
+   "s": 0.0,
+   "e": 8.2,
+   "tags": [
+    "hopp",
+    "styrka"
+   ],
+   "desc": "Boxhopp och step-ups i gymmet",
+   "motion": 13.2
+  },
+  {
+   "id": "63a",
+   "k": 63,
+   "s": 0.0,
+   "e": 8.7,
+   "tags": [
+    "lag",
+    "styrka"
+   ],
+   "desc": "Lagets styrkepass i gymmet",
+   "motion": 11.0
+  },
+  {
+   "id": "64a",
+   "k": 64,
+   "s": 0.0,
+   "e": 7.0,
+   "tags": [
+    "lag",
+    "styrka"
+   ],
+   "desc": "Gymmet fullt med spelare",
+   "motion": 5.3
+  },
+  {
+   "id": "65a",
+   "k": 65,
+   "s": 0.0,
+   "e": 4.68,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Reaktionsövning runt konring",
+   "motion": 19.8
+  },
+  {
+   "id": "66a",
+   "k": 66,
+   "s": 0.0,
+   "e": 6.18,
+   "tags": [
+    "fotarbete",
+    "sprint"
+   ],
+   "desc": "Reaktion och sprint i par",
+   "motion": 17.0
+  },
+  {
+   "id": "67a",
+   "k": 67,
+   "s": 0.0,
+   "e": 5.5,
+   "tags": [
+    "fotarbete",
+    "sprint"
+   ],
+   "desc": "Reaktion och sprint i par",
+   "motion": 14.4
+  },
+  {
+   "id": "68a",
+   "k": 68,
+   "s": 2.0,
+   "e": 6.0,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint på konstgrässtråk mot kameran",
+   "motion": 19.4
+  },
+  {
+   "id": "69a",
+   "k": 69,
+   "s": 4.5,
+   "e": 7.95,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint mot kameran",
+   "motion": 7.6
+  },
+  {
+   "id": "70a",
+   "k": 70,
+   "s": 2.3,
+   "e": 5.85,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint förbi kameran",
+   "motion": 27.6
+  },
+  {
+   "id": "71a",
+   "k": 71,
+   "s": 0.0,
+   "e": 6.5,
+   "tags": [
+    "styrka",
+    "overkropp"
+   ],
+   "desc": "Hantelrodd",
+   "motion": 4.4
+  },
+  {
+   "id": "72a",
+   "k": 72,
+   "s": 0.0,
+   "e": 3.1,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Enbenshopp mellan viktskivor",
+   "motion": 7.9
+  },
+  {
+   "id": "73a",
+   "k": 73,
+   "s": 0.0,
+   "e": 5.18,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Enbenshopp mellan viktskivor",
+   "motion": 6.9
+  },
+  {
+   "id": "75a",
+   "k": 75,
+   "s": 0.0,
+   "e": 6.98,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Enbenshopp och landning",
+   "motion": 4.9
+  },
+  {
+   "id": "76a",
+   "k": 76,
+   "s": 0.0,
+   "e": 8.55,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Enbenshopp med boll",
+   "motion": 6.8
+  },
+  {
+   "id": "77a",
+   "k": 77,
+   "s": 0.0,
+   "e": 4.9,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp från knästående",
+   "motion": 12.1
+  },
+  {
+   "id": "79a",
+   "k": 79,
+   "s": 0.0,
+   "e": 4.98,
+   "tags": [
+    "hopp",
+    "styrka"
+   ],
+   "desc": "Hopp från knästående med hantlar",
+   "motion": 13.2
+  },
+  {
+   "id": "80a",
+   "k": 80,
+   "s": 0.0,
+   "e": 4.58,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Löpteknik: höga knän",
+   "motion": 12.9
+  },
+  {
+   "id": "81a",
+   "k": 81,
+   "s": 1.0,
+   "e": 6.05,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Löpteknik i gymmet",
+   "motion": 14.8
+  },
+  {
+   "id": "82a",
+   "k": 82,
+   "s": 0.0,
+   "e": 6.3,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Skipping och löpteknik",
+   "motion": 19.9
+  },
+  {
+   "id": "83a",
+   "k": 83,
+   "s": 0.0,
+   "e": 5.15,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Löpteknik, spelare springer",
+   "motion": 20.4
+  },
+  {
+   "id": "85a",
+   "k": 85,
+   "s": 0.0,
+   "e": 5.5,
+   "tags": [
+    "fotarbete",
+    "hopp"
+   ],
+   "desc": "Snabba fötter över gummiband",
+   "motion": 11.9
+  },
+  {
+   "id": "86a",
+   "k": 86,
+   "s": 0.0,
+   "e": 9.48,
+   "tags": [
+    "fotarbete",
+    "hopp"
+   ],
+   "desc": "Snabba fötter över gummiband",
+   "motion": 12.0
+  },
+  {
+   "id": "87a",
+   "k": 87,
+   "s": 0.0,
+   "e": 9.4,
+   "tags": [
+    "fotarbete",
+    "hopp"
+   ],
+   "desc": "Hopp över gummiband",
+   "motion": 12.2
+  },
+  {
+   "id": "89a",
+   "k": 89,
+   "s": 0.0,
+   "e": 9.58,
+   "tags": [
+    "fotarbete",
+    "hopp"
+   ],
+   "desc": "Enbenshopp över gummiband",
+   "motion": 14.1
+  },
+  {
+   "id": "90a",
+   "k": 90,
+   "s": 0.3,
+   "e": 3.7,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint på konstgrässtråk",
+   "motion": 9.2
+  },
+  {
+   "id": "91a",
+   "k": 91,
+   "s": 0.0,
+   "e": 5.88,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint mot kameran",
+   "motion": 6.7
+  },
+  {
+   "id": "92a",
+   "k": 92,
+   "s": 0.0,
+   "e": 3.48,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint på stråk",
+   "motion": 12.1
+  },
+  {
+   "id": "93a",
+   "k": 93,
+   "s": 0.0,
+   "e": 8.65,
+   "tags": [
+    "rorlighet",
+    "overkropp"
+   ],
+   "desc": "Plankan med axeltapp i par",
+   "motion": 9.8
+  },
+  {
+   "id": "94a",
+   "k": 94,
+   "s": 0.0,
+   "e": 7.28,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Sidoförflyttning i par",
+   "motion": 8.4
+  },
+  {
+   "id": "95a",
+   "k": 95,
+   "s": 0.0,
+   "e": 7.1,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Björngång",
+   "motion": 10.6
+  },
+  {
+   "id": "96a",
+   "k": 96,
+   "s": 0.0,
+   "e": 4.05,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Krabbgång",
+   "motion": 12.4
+  },
+  {
+   "id": "97a",
+   "k": 97,
+   "s": 0.0,
+   "e": 5.25,
+   "tags": [
+    "fotarbete",
+    "sprint"
+   ],
+   "desc": "Löpning och vändningar",
+   "motion": 22.2
+  },
+  {
+   "id": "98a",
+   "k": 98,
+   "s": 0.0,
+   "e": 3.68,
+   "tags": [
+    "fotarbete",
+    "sprint"
+   ],
+   "desc": "Löpning med riktningsförändring",
+   "motion": 22.3
+  },
+  {
+   "id": "99a",
+   "k": 99,
+   "s": 0.0,
+   "e": 4.68,
+   "tags": [
+    "sprint",
+    "fotarbete"
+   ],
+   "desc": "Löpning i gymmet",
+   "motion": 15.9
+  },
+  {
+   "id": "100a",
+   "k": 100,
+   "s": 0.0,
+   "e": 6.0,
+   "tags": [
+    "fotarbete",
+    "hopp"
+   ],
+   "desc": "Enbenshopp i sidled",
+   "motion": 16.3
+  },
+  {
+   "id": "101a",
+   "k": 101,
+   "s": 0.0,
+   "e": 3.5,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Sidoförflyttning",
+   "motion": 14.9
+  },
+  {
+   "id": "101b",
+   "k": 101,
+   "s": 5.0,
+   "e": 9.25,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Hopp och vändning",
+   "motion": 21.0
+  },
+  {
+   "id": "103a",
+   "k": 103,
+   "s": 0.0,
+   "e": 3.98,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Riktningsförändringar",
+   "motion": 21.1
+  },
+  {
+   "id": "104a",
+   "k": 104,
+   "s": 0.0,
+   "e": 5.25,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Konövning vid lådor",
+   "motion": 7.3
+  },
+  {
+   "id": "105a",
+   "k": 105,
+   "s": 0.0,
+   "e": 4.0,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Spelare springer i gymmet",
+   "motion": 23.2
+  },
+  {
+   "id": "106a",
+   "k": 106,
+   "s": 0.0,
+   "e": 7.48,
+   "tags": [
+    "fotarbete",
+    "hopp"
+   ],
+   "desc": "Zick-zack mellan koner",
+   "motion": 15.1
+  },
+  {
+   "id": "107a",
+   "k": 107,
+   "s": 0.0,
+   "e": 3.3,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp",
+   "motion": 15.4
+  },
+  {
+   "id": "108a",
+   "k": 108,
+   "s": 0.0,
+   "e": 7.4,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Reaktionsduell vid koner",
+   "motion": 15.9
+  },
+  {
+   "id": "109a",
+   "k": 109,
+   "s": 0.0,
+   "e": 5.0,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Reaktionsövning i par",
+   "motion": 6.5
+  },
+  {
+   "id": "110a",
+   "k": 110,
+   "s": 0.0,
+   "e": 5.7,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Reaktion runt en stolpe",
+   "motion": 5.3
+  },
+  {
+   "id": "111a",
+   "k": 111,
+   "s": 0.0,
+   "e": 8.28,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Knäböj på balansplattor med pinne",
+   "motion": 15.3
+  },
+  {
+   "id": "112a",
+   "k": 112,
+   "s": 0.0,
+   "e": 6.5,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Knäböj på viktskivor med pinne",
+   "motion": 18.9
+  },
+  {
+   "id": "113a",
+   "k": 113,
+   "s": 0.0,
+   "e": 6.6,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Bålrotation med viktskiva",
+   "motion": 9.9
+  },
+  {
+   "id": "114a",
+   "k": 114,
+   "s": 0.0,
+   "e": 8.65,
+   "tags": [
+    "overkropp"
+   ],
+   "desc": "Hänga i stång",
+   "motion": 11.1
+  },
+  {
+   "id": "115a",
+   "k": 115,
+   "s": 1.0,
+   "e": 4.25,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Spelare springer",
+   "motion": 21.0
+  },
+  {
+   "id": "116a",
+   "k": 116,
+   "s": 0.5,
+   "e": 3.6,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Spelare springer mot kameran",
+   "motion": 17.6
+  },
+  {
+   "id": "118a",
+   "k": 118,
+   "s": 0.0,
+   "e": 6.7,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Hopp och snabba fötter",
+   "motion": 14.0
+  },
+  {
+   "id": "119a",
+   "k": 119,
+   "s": 0.0,
+   "e": 8.48,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Marklyft med trapbar",
+   "motion": 10.1
+  },
+  {
+   "id": "120a",
+   "k": 120,
+   "s": 0.0,
+   "e": 6.55,
+   "tags": [
+    "overkropp",
+    "rorlighet"
+   ],
+   "desc": "Armhävningsposition och plankgång",
+   "motion": 15.3
+  },
+  {
+   "id": "121a",
+   "k": 121,
+   "s": 0.0,
+   "e": 6.78,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Marklyft med hantlar",
+   "motion": 12.0
+  },
+  {
+   "id": "122a",
+   "k": 122,
+   "s": 0.0,
+   "e": 8.35,
+   "tags": [
+    "styrka",
+    "overkropp"
+   ],
+   "desc": "Press över huvudet med hantel",
+   "motion": 15.9
+  },
+  {
+   "id": "123a",
+   "k": 123,
+   "s": 0.0,
+   "e": 4.88,
+   "tags": [
+    "overkropp",
+    "styrka"
+   ],
+   "desc": "Axelpress med hantel",
+   "motion": 22.3
+  },
+  {
+   "id": "124a",
+   "k": 124,
+   "s": 0.0,
+   "e": 8.65,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Enbenshopp mellan skivor, närbild",
+   "motion": 7.5
+  },
+  {
+   "id": "126a",
+   "k": 126,
+   "s": 0.0,
+   "e": 5.0,
+   "tags": [
+    "match",
+    "lag"
+   ],
+   "desc": "Kvällsträning på belyst plan",
+   "motion": 4.5
+  },
+  {
+   "id": "127a",
+   "k": 127,
+   "s": 0.0,
+   "e": 9.0,
+   "tags": [
+    "lag",
+    "rorlighet"
+   ],
+   "desc": "Laget gör bålövning i par på kvällen",
+   "motion": 10.6
+  },
+  {
+   "id": "128a",
+   "k": 128,
+   "s": 0.0,
+   "e": 6.45,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Konövning i gymmet",
+   "motion": 14.4
+  },
+  {
+   "id": "129a",
+   "k": 129,
+   "s": 0.0,
+   "e": 5.55,
+   "tags": [
+    "fotarbete",
+    "sprint"
+   ],
+   "desc": "Löpning runt koner",
+   "motion": 11.1
+  },
+  {
+   "id": "130a",
+   "k": 130,
+   "s": 0.0,
+   "e": 7.38,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Spelare sprintar på stråket",
+   "motion": 15.6
+  },
+  {
+   "id": "131a",
+   "k": 131,
+   "s": 0.0,
+   "e": 6.0,
+   "tags": [
+    "sprint",
+    "fotarbete"
+   ],
+   "desc": "Sprintövningar på stråket",
+   "motion": 15.8
+  },
+  {
+   "id": "132a",
+   "k": 132,
+   "s": 0.0,
+   "e": 5.5,
+   "tags": [
+    "lag",
+    "rorlighet"
+   ],
+   "desc": "Partnerövning",
+   "motion": 15.0
+  },
+  {
+   "id": "133a",
+   "k": 133,
+   "s": 0.0,
+   "e": 8.28,
+   "tags": [
+    "rorlighet",
+    "lag"
+   ],
+   "desc": "Situps i par",
+   "motion": 10.1
+  },
+  {
+   "id": "134a",
+   "k": 134,
+   "s": 0.0,
+   "e": 9.5,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Marklyft med skivstång",
+   "motion": 9.1
+  },
+  {
+   "id": "135a",
+   "k": 135,
+   "s": 0.0,
+   "e": 9.0,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Löpning på löpband utan motor",
+   "motion": 15.7
+  },
+  {
+   "id": "137a",
+   "k": 137,
+   "s": 0.0,
+   "e": 4.3,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Sidoplanka (Copenhagen)",
+   "motion": 9.3
+  },
+  {
+   "id": "138a",
+   "k": 138,
+   "s": 0.0,
+   "e": 9.3,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Övning med viktskiva",
+   "motion": 7.4
+  },
+  {
+   "id": "139a",
+   "k": 139,
+   "s": 0.5,
+   "e": 4.8,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint på stråket",
+   "motion": 30.2
+  },
+  {
+   "id": "142a",
+   "k": 142,
+   "s": 0.0,
+   "e": 5.48,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Riktningsförändringar vid koner",
+   "motion": 9.7
+  },
+  {
+   "id": "143a",
+   "k": 143,
+   "s": 0.0,
+   "e": 6.1,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprintstart vid koner",
+   "motion": 4.8
+  },
+  {
+   "id": "145a",
+   "k": 145,
+   "s": 0.0,
+   "e": 7.08,
+   "tags": [
+    "slade",
+    "styrka"
+   ],
+   "desc": "Slädpress i par",
+   "motion": 16.1
+  },
+  {
+   "id": "146a",
+   "k": 146,
+   "s": 0.0,
+   "e": 8.48,
+   "tags": [
+    "slade",
+    "styrka"
+   ],
+   "desc": "Slädpress på stråket",
+   "motion": 26.1
+  },
+  {
+   "id": "148a",
+   "k": 148,
+   "s": 0.0,
+   "e": 8.4,
+   "tags": [
+    "overkropp"
+   ],
+   "desc": "Armhävningar",
+   "motion": 12.0
+  },
+  {
+   "id": "149a",
+   "k": 149,
+   "s": 0.0,
+   "e": 3.85,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp över låda",
+   "motion": 11.2
+  },
+  {
+   "id": "151a",
+   "k": 151,
+   "s": 0.0,
+   "e": 8.58,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp ner från låda",
+   "motion": 7.6
+  },
+  {
+   "id": "152a",
+   "k": 152,
+   "s": 0.0,
+   "e": 2.95,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp från låda",
+   "motion": 5.7
+  },
+  {
+   "id": "153a",
+   "k": 153,
+   "s": 0.0,
+   "e": 2.45,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp",
+   "motion": 9.3
+  },
+  {
+   "id": "154a",
+   "k": 154,
+   "s": 0.0,
+   "e": 4.8,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp ner från låda",
+   "motion": 8.8
+  },
+  {
+   "id": "155a",
+   "k": 155,
+   "s": 0.0,
+   "e": 7.68,
+   "tags": [
+    "fotarbete",
+    "sprint"
+   ],
+   "desc": "Löpövning mellan markeringar",
+   "motion": 23.5
+  },
+  {
+   "id": "156a",
+   "k": 156,
+   "s": 0.0,
+   "e": 8.7,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint på löpband",
+   "motion": 13.9
+  },
+  {
+   "id": "157a",
+   "k": 157,
+   "s": 0.0,
+   "e": 3.08,
+   "tags": [
+    "fotarbete"
+   ],
+   "desc": "Snabb reaktionsövning",
+   "motion": 24.2
+  },
+  {
+   "id": "159a",
+   "k": 159,
+   "s": 0.0,
+   "e": 7.4,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Löpteknik och skipping",
+   "motion": 18.2
+  },
+  {
+   "id": "160a",
+   "k": 160,
+   "s": 0.0,
+   "e": 8.38,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Löpteknik: A-skip",
+   "motion": 18.5
+  },
+  {
+   "id": "161a",
+   "k": 161,
+   "s": 0.0,
+   "e": 4.85,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint mot kameran",
+   "motion": 17.4
+  },
+  {
+   "id": "162a",
+   "k": 162,
+   "s": 0.0,
+   "e": 6.45,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Två spelare sprintar mot kameran",
+   "motion": 16.1
+  },
+  {
+   "id": "163a",
+   "k": 163,
+   "s": 0.0,
+   "e": 4.7,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp upp på viktskivor",
+   "motion": 18.6
+  },
+  {
+   "id": "165a",
+   "k": 165,
+   "s": 0.0,
+   "e": 4.6,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Marklyft med hantlar",
+   "motion": 9.6
+  },
+  {
+   "id": "168a",
+   "k": 168,
+   "s": 0.0,
+   "e": 6.55,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Marklyft med skivstång",
+   "motion": 13.7
+  },
+  {
+   "id": "169a",
+   "k": 169,
+   "s": 0.0,
+   "e": 3.18,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Marklyft",
+   "motion": 8.5
+  },
+  {
+   "id": "171a",
+   "k": 171,
+   "s": 0.0,
+   "e": 4.4,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Hopp på stället",
+   "motion": 7.4
+  },
+  {
+   "id": "172a",
+   "k": 172,
+   "s": 4.5,
+   "e": 8.3,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp",
+   "motion": 6.0
+  },
+  {
+   "id": "173a",
+   "k": 173,
+   "s": 0.0,
+   "e": 9.5,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Bålrotation med medicinboll på golvet",
+   "motion": 10.9
+  },
+  {
+   "id": "174a",
+   "k": 174,
+   "s": 0.0,
+   "e": 4.8,
+   "tags": [
+    "overkropp"
+   ],
+   "desc": "Pull-ups",
+   "motion": 12.1
+  },
+  {
+   "id": "176a",
+   "k": 176,
+   "s": 0.0,
+   "e": 9.2,
+   "tags": [
+    "overkropp"
+   ],
+   "desc": "Pull-ups",
+   "motion": 18.9
+  },
+  {
+   "id": "177a",
+   "k": 177,
+   "s": 0.0,
+   "e": 8.8,
+   "tags": [
+    "rorlighet"
+   ],
+   "desc": "Balans på ett ben",
+   "motion": 18.3
+  },
+  {
+   "id": "178a",
+   "k": 178,
+   "s": 0.0,
+   "e": 8.1,
+   "tags": [
+    "hopp",
+    "fotarbete",
+    "rorlighet"
+   ],
+   "desc": "Enbenshopp och balans",
+   "motion": 9.3
+  },
+  {
+   "id": "179a",
+   "k": 179,
+   "s": 1.0,
+   "e": 6.78,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprint på stråket mot kameran",
+   "motion": 29.5
+  },
+  {
+   "id": "180a",
+   "k": 180,
+   "s": 0.0,
+   "e": 5.68,
+   "tags": [
+    "overkropp"
+   ],
+   "desc": "Pull-ups med gummiband",
+   "motion": 10.6
+  },
+  {
+   "id": "181a",
+   "k": 181,
+   "s": 1.0,
+   "e": 7.78,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Sprintövning mot väggen",
+   "motion": 7.2
+  },
+  {
+   "id": "182a",
+   "k": 182,
+   "s": 0.0,
+   "e": 7.8,
+   "tags": [
+    "rorlighet",
+    "overkropp"
+   ],
+   "desc": "Axelrörlighet med stång",
+   "motion": 15.3
+  },
+  {
+   "id": "184a",
+   "k": 184,
+   "s": 0.0,
+   "e": 4.35,
+   "tags": [
+    "styrka",
+    "rorlighet"
+   ],
+   "desc": "Rotationskast med medicinboll",
+   "motion": 16.6
+  },
+  {
+   "id": "185a",
+   "k": 185,
+   "s": 0.0,
+   "e": 8.1,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Kettlebellswing",
+   "motion": 10.3
+  },
+  {
+   "id": "186a",
+   "k": 186,
+   "s": 0.0,
+   "e": 8.4,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Skidergometer",
+   "motion": 9.2
+  },
+  {
+   "id": "187a",
+   "k": 187,
+   "s": 0.0,
+   "e": 8.78,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Enbenshopp längs bänk",
+   "motion": 15.7
+  },
+  {
+   "id": "188a",
+   "k": 188,
+   "s": 2.0,
+   "e": 8.4,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp upp på viktskivor",
+   "motion": 15.7
+  },
+  {
+   "id": "189a",
+   "k": 189,
+   "s": 0.0,
+   "e": 6.3,
+   "tags": [
+    "hopp"
+   ],
+   "desc": "Boxhopp",
+   "motion": 15.1
+  },
+  {
+   "id": "190a",
+   "k": 190,
+   "s": 0.0,
+   "e": 5.15,
+   "tags": [
+    "hopp",
+    "lag"
+   ],
+   "desc": "Boxhopp i laget",
+   "motion": 17.3
+  },
+  {
+   "id": "202a",
+   "k": 202,
+   "s": 0.0,
+   "e": 7.18,
+   "tags": [
+    "sprint"
+   ],
+   "desc": "Lätt löpning på stråket",
+   "motion": 4.1
+  },
+  {
+   "id": "204a",
+   "k": 204,
+   "s": 0.0,
+   "e": 8.5,
+   "tags": [
+    "styrka"
+   ],
+   "desc": "Benspark i maskin",
+   "motion": 0.3
+  },
+  {
+   "id": "205a",
+   "k": 205,
+   "s": 0.0,
+   "e": 8.0,
+   "tags": [
+    "hopp",
+    "fotarbete"
+   ],
+   "desc": "Små hopp på stället",
+   "motion": 5.4
+  }
+ ]
+}

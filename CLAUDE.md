@@ -41,8 +41,13 @@ Gör inget och svara bara kort om det inte finns något nytt avsnitt.
 6. **Skriv `work/<avsnitt>/plan.json`** (format i `clips/render.py`):
    - `start`/`end` från `words.json`: första ordets `s` − 0,12 och sista
      ordets `e` + 0,35.
-   - `broll`: 10–18 löpnummer `k` ur `config/broll_tags.json`, valda efter
-     vad som sägs (kategorierna beskriver innehållet). Bara k som finns där.
+   - `topics`: 1–3 taggar som klippet handlar om (sprint, hopp, styrka,
+     overkropp, rorlighet, fotarbete, slade, match, lag). B-roll väljs sedan
+     automatiskt per mening ur `config/broll_scenes.json`: bilden byts vid
+     meningsslut/pauser, matchar orden som sägs (t.ex. "sprint" → löpning,
+     "jump" → hopp) och ingen scen upprepas i avsnittet. Valet skrivs till
+     `work/<avsnitt>/broll_choice.json` – läs den och kontrollera att bilderna
+     passar. Ange inte `broll` för hand.
    - `fix`: rätta tydligt felhörda ord (engelska fackord, namn, siffror).
      Gissa inte – lämna hellre och flagga i rapporten.
    - `posts`: Instagram (kort, emojis ok, 5–8 hashtags), Facebook (lite
@@ -64,7 +69,13 @@ Gör inget och svara bara kort om det inte finns något nytt avsnitt.
 - Publicera aldrig själv på sociala medier förrän Artem uttryckligen bett om det.
 - Radera, flytta eller ändra aldrig något i Drive.
 - Committa aldrig ljud, video eller modeller (se .gitignore).
-- B-roll visar barn och ungdomar – använd bara klipp ur `broll_tags.json`.
+- B-roll visar barn och ungdomar – använd bara scener ur `broll_scenes.json`.
+  Nya filmer i mapp 3: lägg till dem i `broll_tags.json`, kör
+  `python clips/broll_analyze.py motion` och `sheets <k...>`, titta på
+  kontaktarken och skriv scener (sekunder där något händer + taggar).
+  Filmer med logga, text eller skärminspelning tas inte med.
+- HDR-filmer (iPhone) tonemappas i `clips/broll.py` – ta inte bort det, då
+  blir bilden blek och för ljus.
 - Ändringar i utseende görs i `config/brand.json` eller `clips/render.py`.
   Nuvarande stil är godkänd av Artem: fet seriff (Fraunces), rubrik på svart
   rundad platta, undertexter med svart kontur och klarblå (#009dfd) platta

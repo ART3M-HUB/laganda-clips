@@ -14,15 +14,17 @@ plan.json (skrivs av agenten efter att den läst transcript.txt):
       "start": 123.4,
       "end": 171.0,
       "title": "Din förmåga att anpassa dig avgör din succé",
-      "broll": [12, 55, 90, 168],
+      "topics": ["sprint", "lag"],
       "fix": {"Laganda": "Laganda"},
       "posts": {"instagram": "...", "linkedin": "...", "facebook": "...", "x": "..."}
     }
   ]
 }
 
-"broll" är löpnummer (k) ur config/broll_tags.json i den ordning de ska
-visas; de hämtas automatiskt. "fix" rättar felhörda ord i undertexterna.
+"topics" är vad klippet handlar om. B-roll väljs per mening av
+clips/broll_pick.py ur config/broll_scenes.json (bild efter ord, byten vid
+naturliga ställen, inga upprepningar); valet sparas i broll_choice.json bredvid
+planen. "fix" rättar felhörda ord i undertexterna.
 
 Stil (efter exemplen i Drive-mapp 2): B-roll i helbild, hook-rubrik överst i
 fet seriff på svart rundad platta, undertexter några ord i taget där ordet som
