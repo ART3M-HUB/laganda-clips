@@ -200,6 +200,14 @@
    "talk\\w*",
    "communicat\\w*",
    "listen\\w*"
+  ],
+  "plankan": [
+   "planks?",
+   "planka\\w*",
+   "plankan",
+   "sidoplank\\w*",
+   "copenhagen\\w*",
+   "köpenhamn\\w*"
   ]
  },
  "scenes": [
@@ -1109,7 +1117,8 @@
    "e": 8.65,
    "tags": [
     "rorlighet",
-    "overkropp"
+    "overkropp",
+    "plankan"
    ],
    "desc": "Plankan med axeltapp i par",
    "motion": 9.8
@@ -1577,7 +1586,8 @@
    "s": 0.0,
    "e": 4.3,
    "tags": [
-    "rorlighet"
+    "rorlighet",
+    "plankan"
    ],
    "desc": "Sidoplanka (Copenhagen)",
    "motion": 9.3
