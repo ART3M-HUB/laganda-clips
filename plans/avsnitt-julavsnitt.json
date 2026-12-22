@@ -1,0 +1,185 @@
+{
+ "episode": "avsnitt-julavsnitt",
+ "audio": "work/christmas/christmas.wav",
+ "words": "work/christmas/words_final.json",
+ "clips": [
+  {
+   "id": "christmas01",
+   "start": 612.74,
+   "end": 637.0,
+   "title": "Tre korta pass i veckan över jul",
+   "topics": [
+    "styrka",
+    "lag"
+   ],
+   "posts": {
+    "instagram": "Julklapp nr 1 från Laganda-podden 🎁 Tre korta pass i veckan över jullovet. En nivå som många klarar av – och rimligt när julen är full av resor och annat 🎄💪\n\n#fysträning #fotboll #tränare #laganda #jullov #träningsplan",
+    "facebook": "Hur mycket ska spelarna träna över jul? I julavsnittet blir svaret tre korta pass i veckan – en nivå som många kan klara av, inte för krävande, och rimlig när det är jul och kanske mycket resor. Hur lägger ni upp jullovet i ert lag?",
+    "linkedin": "Hur mycket träning är rimligt över jullovet?\n\nI julavsnittet av Laganda-podden landar vi i tre korta pass i veckan. Det är en nivå som många spelare kan klara av, det är inte för krävande, och det passar en period med resor och mycket annat som händer.\n\nEn plan som är realistisk blir oftare genomförd.\n\n#fysträning #tränare #fotboll",
+    "x": "Träning över jul? Tre korta pass i veckan. En nivå många klarar av – och rimligt när julen är full av resor. 🎄 #fysträning #laganda"
+   },
+   "fix": {
+    "fira": "fyra"
+   }
+  },
+  {
+   "id": "christmas02",
+   "start": 731.16,
+   "end": 765.02,
+   "title": "De tre viktigaste att behålla över jullovet",
+   "topics": [
+    "sprint",
+    "styrka"
+   ],
+   "posts": {
+    "instagram": "Tre saker att behålla över jullovet 👇\n1️⃣ Sprints – korta och långa, så gott det går (löpband i värsta fall)\n2️⃣ Baksidorna\n3️⃣ Ljumskarna\nDe vanligaste övningarna: Nordic och Copenhagen 🦵\n\n#fysträning #fotboll #tränare #laganda #jullov #sprint",
+    "facebook": "Vad är viktigast att hålla igång över jullovet? Tre saker: sprints – korta och långa sträckor, så gott det går – och mycket kärlek för baksidorna och ljumskarna. Är det snö kör man där gymmet har en lång yta, eller i värsta fall på ett löpband. Vilka övningar kör era spelare för baksida och ljumske?",
+    "linkedin": "Tre förmågor att bibehålla under ett uppehåll:\n\n1. Sprint – korta och långa sträckor, så gott det går. Snö? Använd en lång yta i gymmet eller i värsta fall ett löpband.\n2. Baksida\n3. Ljumske\n\nDe två vanligaste övningarna för de två sista är Nordic och Copenhagen.\n\n#fysträning #tränare #skadeprevention",
+    "x": "Tre saker att behålla över jullovet: sprints (korta och långa), baksidorna och ljumskarna. Nordic + Copenhagen är de vanligaste övningarna. #fysträning #laganda"
+   },
+   "fix": {
+    "springs": "sprints",
+    "labband": "löpband",
+    "Copenhage": "Copenhagen"
+   }
+  },
+  {
+   "id": "christmas03",
+   "start": 966.8,
+   "end": 1002.91,
+   "title": "Kör RDL på ett ben – med rotation",
+   "topics": [
+    "styrka",
+    "rorlighet"
+   ],
+   "posts": {
+    "instagram": "RDL = rumänsk marklyft – tänk vanlig marklyft med rakare ben 🏋️\nNästa steg: kör på ett ben och rotera lite mot sidan du har framför dig. Musklerna går inte bara rakt – träna dem så också 🔄\n\n#fysträning #fotboll #tränare #laganda #jullov #styrketräning #baksida",
+    "facebook": "Kör ni RDL (rumänsk marklyft) med era spelare? I klippet visar vi en variant: på ett ben, med det andra benet lite bakom, och en liten rotation mot sidan när du går ner. Varför? Musklerna går inte bara rakt upp och ner – det blir lite rotation, och då behöver de stärkas på det sättet också. Testar ni rotation i er baksidesträning?",
+    "linkedin": "Baksidesträning behöver mer än rörelser rakt upp och ner.\n\nEn variant: RDL på ett ben, med det andra benet lite bakom, och en lätt rotation mot det främre benets sida på vägen ner. Musklerna går inte bara rakt – det blir lite rotation, och därför behöver de tränas så också.\n\n#styrketräning #fysträning #tränare",
+    "x": "RDL på ett ben + lite rotation mot främre benets sida. Musklerna går inte bara rakt – träna dem så också. #styrketräning #laganda"
+   }
+  },
+  {
+   "id": "christmas04",
+   "start": 1040.44,
+   "end": 1083.19,
+   "title": "Är din vänstra baksida svagare? Testa så här",
+   "topics": [
+    "styrka",
+    "rorlighet"
+   ],
+   "posts": {
+    "instagram": "Biomekanisk överkurs 🤓 Ligg på rygg med båda fötterna på en låg stol eller pall och lyft rumpan. Byt sedan till höger ben – och vänster. För många är vänster mycket jobbigare 😮\n(Teori + erfarenhet, inte fakta – som sagt i klippet.)\n\n#fysträning #fotboll #tränare #laganda #jullov #hamstring #baksida",
+    "facebook": "Ett enkelt test att prova själv: ligg på rygg, fötterna på en låg stol eller pall, och lyft på rumpan – då känner du baksidan direkt. Lyft sedan på bara höger ben och sedan bara vänster. För många är vänster mycket jobbigare. Teorin i klippet (och, som det sägs, teori och erfarenhet – inte fakta): bäckenet är ofta roterat mot vänstersidan. Testa och berätta – kände du någon skillnad?",
+    "linkedin": "Ett enkelt baksidestest för spelare:\n\nLigg på rygg med fötterna på en låg stol eller pall och lyft höften. Gör sedan samma sak på ett ben – höger, sedan vänster. Enligt erfarenheten i klippet blir vänster ofta mycket jobbigare.\n\nFörklaringen som ges (uttryckligen teori och erfarenhet, inte fakta): bäckenet är ofta roterat mot vänster, vilket nedsätter baksidans förmåga att kontrahera i förkortat läge.\n\n#fysträning #biomekanik #tränare",
+    "x": "Test: rygg, fötterna på en pall, lyft rumpan. Byt till ett ben – höger, sen vänster. För många är vänster mycket jobbigare. #hamstring #laganda"
+   },
+   "fix": {
+    "handsfings": "hamstrings",
+    "hemshing": "hamstring",
+    "palt": "pall"
+   }
+  },
+  {
+   "id": "christmas05",
+   "start": 1449.28,
+   "end": 1477.68,
+   "title": "Därför ger Nordic så mycket träningsvärk",
+   "topics": [
+    "styrka"
+   ],
+   "posts": {
+    "instagram": "Varför blir man så öm av Nordic? 🥵 Excentrisk belastning ger mest träningsvärk – och Nordic kräver typ 70 % högre styrka än man har för att ta sig upp och ner. Per definition excentrisk överbelastning 💥\n\n#fysträning #fotboll #tränare #laganda #jullov #nordichamstring #träningsvärk",
+    "facebook": "Har era spelare klagat på träningsvärk efter Nordic hamstring curls? Det finns en förklaring: du får aldrig så mycket träningsvärk som under excentrisk belastning, och Nordic kräver ungefär 70 % högre styrka än man har för att ta sig upp och ner. Det är per definition excentrisk överbelastning. Hur doserar ni Nordic?",
+    "linkedin": "Varför ger Nordic hamstring curls så mycket träningsvärk?\n\nExcentrisk belastning ger mest träningsvärk. I klippet förklaras att Nordic generellt ligger på 1,5–1,7 gånger den koncentriska kapaciteten – det krävs typ 70 % högre styrka än man har för att ta sig upp och ner. Det är per definition excentrisk överbelastning.\n\nBra att veta när man planerar in övningen.\n\n#fysträning #skadeprevention #tränare",
+    "x": "Nordic kräver typ 70 % högre styrka än du har för att ta dig upp och ner. Excentrisk överbelastning = maximal träningsvärk. #nordichamstring #laganda"
+   },
+   "fix": {
+    "Hemstring": "Hamstring"
+   }
+  },
+  {
+   "id": "christmas06",
+   "start": 1566.38,
+   "end": 1601.83,
+   "title": "Så gör du Copenhagen-plankan",
+   "topics": [
+    "styrka",
+    "rorlighet"
+   ],
+   "posts": {
+    "instagram": "Copenhagen-plankan steg för steg 👇\n• Sidoplanka – lyft bäckenet\n• Överbenet på en stol, bänk, pall eller i en kompis händer\n• Belastningen på insidan av överbenet\n= statisk belastning på ljumsken och motsatta sidans obliker 💪\n\n#fysträning #fotboll #tränare #laganda #jullov #copenhagen #ljumske",
+    "facebook": "Så gör du Copenhagen-plankan: lägg dig i sidoplanka, lyft bäckenet och lägg överbenet på ett högre underlag – en stol, en bänk, en pall eller en kompis händer – med belastningen på insidan av överbenet. Då får du en statisk belastning på ljumsken och motsatta sidans obliker. Kör ni Copenhagen i ert lag?",
+    "linkedin": "Copenhagen-plankan i korthet:\n\nSidoplanka med överbenet mot ett högre underlag (stol, bänk, pall eller en kompis händer) och belastningen på insidan av överbenet. Resultatet är en isometrisk kontraktion – statisk belastning på ljumsken och motsatta sidans obliker.\n\nEnkel att genomföra nästan var som helst.\n\n#fysträning #skadeprevention #tränare",
+    "x": "Copenhagen-plankan: sidoplanka, överbenet på en stol/bänk/kompis, belastning på insidan av överbenet. Statisk belastning på ljumske + obliker. #laganda"
+   }
+  },
+  {
+   "id": "christmas07",
+   "start": 2196.36,
+   "end": 2246.31,
+   "title": "Löptest första träningen efter jul? Stygg lista",
+   "topics": [
+    "sprint",
+    "lag"
+   ],
+   "posts": {
+    "instagram": "Tomtens lista 🎅 Löptest första träningen efter juluppehållet – snäll eller stygg?\nSvar: STYGG ❌ Att vila är också en uppgift. Fel tid att försöka ta spelarna till en ny nivå.\n\n#fysträning #fotboll #tränare #laganda #jullov #löptest",
+    "facebook": "Snäll eller stygg? Löptest första träningen efter juluppehållet. I julavsnittet hamnar det på stygga listan: att hota med att det kommer att synas första dagen hjälper ingen, att vila är också en uppgift, och över jul är det fel tid att försöka ta spelarna till en ny nivå. Håller du med?",
+    "linkedin": "Löptest första träningen efter juluppehållet – bra idé?\n\nI julavsnittet av Laganda-podden blir svaret nej. Att vila är också en uppgift. Att underhålla funktion är en sak, men att försöka ta spelarna till en ny nivå över jul är fel tid.\n\n#fysträning #tränare #ledarskap",
+    "x": "Löptest första träningen efter juluppehållet? Stygga listan. Att vila är också en uppgift – och jul är fel tid att jaga en ny nivå. 🎅 #laganda"
+   }
+  },
+  {
+   "id": "christmas08",
+   "start": 2272.28,
+   "end": 2310.25,
+   "title": "Ta en vecka ledigt över jul",
+   "topics": [
+    "lag"
+   ],
+   "posts": {
+    "instagram": "Det är okej att ta en vecka ledigt 🎄 Kanske har det varit en lång säsong. Sov ut, ta en långsam morgon, var med familjen och gör något annat du älskar. Ta ledigt – och var ledig ❤️\n\n#fysträning #fotboll #tränare #laganda #jullov #vila #återhämtning",
+    "facebook": "Många spelare känner att de måste hålla igång hela julen. Men en vecka ledigt är okej – det kanske har varit en lång säsong, och det är skönt mentalt att få en långsam morgon och tid med familjen. Ta ledigt och var ledig. Hur gör ni i ert lag över jul?",
+    "linkedin": "En påminnelse inför jul: det är okej att ta en vecka ledigt.\n\nMånga spelare känner att de måste hålla igång. Men efter en lång säsong behöver man också mental vila – en långsam morgon, tid med familjen, något annat man älskar att göra.\n\nTa ledigt, och var ledig.\n\n#tränare #återhämtning #idrott",
+    "x": "Det är okej att ta en vecka ledigt över jul. Långsam morgon, tid med familjen. Ta ledigt – och var ledig. 🎄 #laganda"
+   },
+   "fix": {
+    "förstränare": "fystränare",
+    "konstiga": "konstigheter"
+   }
+  },
+  {
+   "id": "christmas09",
+   "start": 2902.48,
+   "end": 2955.87,
+   "title": "Så ska första passet i januari se ut",
+   "topics": [
+    "sprint",
+    "lag"
+   ],
+   "posts": {
+    "instagram": "Första passet i januari 👇\n🐢 Långsam, mjuk, skön uppvärmning\n⚡ Lite toner av intensitet\n🏃 Lägre intensitet, högre volym – tempolöpning\n🧠 Mer aerobt, mer taktiskt\n\"Vi är här, men vi är inte där än.\"\n\n#fysträning #fotboll #tränare #laganda #jullov #försäsong",
+    "facebook": "Hur ska första träningen efter juluppehållet se ut? Förslaget i julavsnittet: skaka av rosten med en långsam, mjuk uppvärmning, lite toner av intensitet – och sedan lägre intensitet men högre volym. Spika basics, tempolöpning, tänk mer aerobt och taktiskt. Vi är här, men vi är inte där än. Hur ser ert första pass ut?",
+    "linkedin": "Ett alternativ till det extremt högintensiva första passet efter uppehållet:\n\n• Långsam, mjuk uppvärmning med inslag av intensitet\n• Lägre intensitet, högre volym\n• Spika basics, tempolöpning\n• Mer aerobt och taktiskt, mindre anaerobt och intensivt\n\nSignalen till spelarna: vi är här, men vi är inte där än.\n\n#fysträning #tränare #fotboll",
+    "x": "Första passet i januari: mjuk uppvärmning, lägre intensitet, högre volym, tempolöpning. Vi är här – men inte där än. #fysträning #laganda"
+   }
+  },
+  {
+   "id": "christmas10",
+   "start": 3163.98,
+   "end": 3201.49,
+   "title": "Breddlagen förtjänar också bra fysträning",
+   "topics": [
+    "lag",
+    "match"
+   ],
+   "posts": {
+    "instagram": "Önskan till nästa år 🎁 Bättre verktyg för breddlagen – inte bara för akademilagen. Det finns oslipade diamanter som inte blommat ut än 💎 Så höjer vi nivån på idrotten.\n\n#fysträning #fotboll #tränare #laganda #jullov #breddidrott #ungdomsfotboll",
+    "facebook": "Om vi fick önska en sak av fysträningen i svensk ungdomsidrott nästa år: bättre verktyg för breddlagen, inte bara för akademilagen. Det finns oslipade diamanter som kanske inte blommat ut än. Därför bygger vi Laganda – färdiga uppvärmningar och pass för lag: https://laganda.vercel.app/info.html\nVad skulle ditt lag behöva mest?",
+    "linkedin": "Hur höjer vi nivån i svensk ungdomsidrott?\n\nI julavsnittet av Laganda-podden är önskan tydlig: ge breddlagen bättre verktyg och bättre fysträning – inte bara akademilagen. Där finns oslipade diamanter som kanske inte blommat ut än.\n\nDet är därför vi bygger Laganda: https://laganda.vercel.app/info.html\n\n#ungdomsidrott #tränare #fysträning",
+    "x": "Önskan för nästa år: bättre fysträning för breddlagen, inte bara akademilagen. Där finns oslipade diamanter. 💎 laganda.vercel.app/info.html #laganda"
+   }
+  }
+ ]
+}
